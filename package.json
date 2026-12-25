@@ -1,6 +1,6 @@
 {
   "name": "dsh-timefold",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "description": "Conversation rewind with shadow-git file snapshots and forked history — forks from dsh-recall-plugin 2.6.7, merges dsh-rewind interaction, fixes silent-failure paths on DSH 0.2.2",
   "icon": "assets/icon.svg",
   "type": "module",
@@ -78,7 +78,8 @@
         "0.2.2-rc.1": "compatible",
         "0.2.2-rc.2": "compatible",
         "0.2.2-rc.3": "compatible",
-        "0.3.0-rc.4": "compatible"
+        "0.3.0-rc.4": "compatible",
+        "0.3.0-rc.5": "compatible"
       }
     }
   },
